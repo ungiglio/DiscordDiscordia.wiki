@@ -30,7 +30,7 @@ Lande della Discordia was born from a desire to create a Discord environment tha
 
 Lande della Discordia is designed for use with Vencord. To install:
 
-1. Download the theme files from our [GitHub repository](https://github.com/ungiglio/DiscordDiscordia).
+1. Download the theme files from our [GitHub repository](https://github.com/ungiglio/DiscordDiscordia/releases/).
 2. Open your Discord client.
 3. Navigate to Vencord > Themes.
 4. Under "Local Themes", select "Open Themes Folder" and upload the downloaded file named "Discordia.theme.css".
@@ -46,16 +46,12 @@ While Lande della Discordia looks great out of the box, you can customize variou
 
 Encountering issues? Our [Troubleshooting Guide](link-to-troubleshooting-guide) covers common problems and their solutions. If you can't find a solution, please report the issue on our [GitHub Issues](https://github.com/ungiglio/DiscordDiscordia/issues) page.
 
-## Contributing
-
-We welcome contributions to Lande della Discordia! Whether it's bug reports, feature suggestions, or code contributions, please check our [Contributing Guidelines](link-to-contributing-guidelines) for more information on how to get involved.
-
 ## Support
 
 Need help or have questions? Here are some ways to get support:
 
-- [FAQ](link-to-faq)
-- [Discord Server](link-to-discord-server)
+- [FAQ](none)
+- [Discord Server](https://discord.gg/kaphShJrcb)
 - [GitHub Issues](https://github.com/ungiglio/DiscordDiscordia/issues)
 
 ---
