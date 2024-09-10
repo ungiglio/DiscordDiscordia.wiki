@@ -1,4 +1,3 @@
-# Installation guide
 This document is a guide for installing [Lande della Discordia](https://ungiglio.github.io/DiscordDiscordia/) Discord theme using the Vencord or BetterDiscord modified client.
 ## Vencord
 To install the "Lande della Discordia" theme:
