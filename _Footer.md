@@ -1,1 +1,1 @@
-© 2024 ungiglio, All rights reserved.
+© 2024 ungiglio. All rights reserved.
