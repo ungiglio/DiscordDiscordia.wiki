@@ -1,5 +1,3 @@
-# Lande della Discordia Guidelines
-
 ![Lande della Discordia banner](https://i.imgur.com/mbe3YLR.png)
 
 Lande della Discordia is a custom purple theme designed to enhance your Discord experience. Created by [@ungiglio](https://github.com/ungiglio), this theme transforms your Discord interface into something truly unique and elegant.
