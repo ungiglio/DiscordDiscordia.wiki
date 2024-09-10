@@ -36,7 +36,7 @@ Lande della Discordia is designed for use with Vencord. To install:
 4. Under "Local Themes", select "Open Themes Folder" and upload the downloaded file named "Discordia.theme.css".
 5. Click "Load Missing Themes" and toggle on the "Lande della Discordia" card.
 
-For detailed installation instructions, please visit our [Installation Guide](link-to-installation-guide).
+For detailed installation instructions, please visit our [Installation Guide](installation-guide).
 
 ## Customization
 
@@ -50,7 +50,7 @@ Encountering issues? Our [Troubleshooting Guide](link-to-troubleshooting-guide) 
 
 Need help or have questions? Here are some ways to get support:
 
-- [FAQ](none)
+- [FAQ](faq)
 - [Discord Server](https://discord.gg/kaphShJrcb)
 - [GitHub Issues](https://github.com/ungiglio/DiscordDiscordia/issues)
 
