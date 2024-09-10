@@ -2,7 +2,7 @@
 
 ![ungiglio's logo](https://i.imgur.com/ZBnk5N8.png)
 
-Lande della Discordia is a custom purple theme designed to enhance your Discord experience. Created by [ungiglio](https://github.com/ungiglio), this theme transforms your Discord interface into something truly unique and elegant.
+Lande della Discordia is a custom purple theme designed to enhance your Discord experience. Created by [@ungiglio](https://github.com/ungiglio), this theme transforms your Discord interface into something truly unique and elegant.
 
 ## Table of Contents
 
