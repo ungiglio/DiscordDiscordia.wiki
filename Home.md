@@ -1,4 +1,4 @@
-# Welcome to Lande della Discordia
+# Lande della Discordia Guidelines
 
 ![ungiglio's logo](https://i.imgur.com/ZBnk5N8.png)
 
