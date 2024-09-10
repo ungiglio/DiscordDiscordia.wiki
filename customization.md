@@ -1,4 +1,4 @@
-Here's an explanation of the customization process for the "Lande della Discordia" Discord theme, written in Markdown:
+This document it's an explanation of the customization process for the "Lande della Discordia" Discord theme.
 
 ### Introduction
 
