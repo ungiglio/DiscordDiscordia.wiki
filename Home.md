@@ -9,8 +9,7 @@ Lande della Discordia is a custom purple theme designed to enhance your Discord 
 3. [Installation](#installation)
 4. [Customization](#customization)
 5. [Troubleshooting](#troubleshooting)
-6. [Contributing](#contributing)
-7. [Support](#support)
+6. [Support](#support)
 
 ## About the Theme
 
