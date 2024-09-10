@@ -24,7 +24,7 @@ Lande della Discordia was born from a desire to create a Discord environment tha
 - **Custom UI Elements**: Redesigned buttons, menus, and icons for a cohesive look.
 - **Enhanced Readability**: Optimized contrast for comfortable long-term use.
 - **Responsive Design**: Looks great on various screen sizes and resolutions.
-- **Vencord Compatible**: Designed to work seamlessly with the Vencord client mod.
+- **Vencord & BetterDiscord Compatible**: Designed to work seamlessly with the Vencord client mod.
 
 ## Installation
 
@@ -33,18 +33,18 @@ Lande della Discordia is designed for use with Vencord. To install:
 1. Download the theme files from our [GitHub repository](https://github.com/ungiglio/DiscordDiscordia/releases/).
 2. Open your Discord client.
 3. Navigate to Vencord > Themes.
-4. Under "Local Themes", select "Open Themes Folder" and upload the downloaded file named "Discordia.theme.css".
+4. Under "Local Themes", select "Open Themes Folder" and upload the downloaded file named "discordia.theme.css".
 5. Click "Load Missing Themes" and toggle on the "Lande della Discordia" card.
 
-For detailed installation instructions, please visit our [Installation Guide](installation-guide).
+For detailed installation instructions, please visit our [Installation Guide](installation).
 
 ## Customization
 
-While Lande della Discordia looks great out of the box, you can customize various aspects of the theme to suit your preferences. Check out our [Customization Guide](link-to-customization-guide) for more information.
+While Lande della Discordia looks great out of the box, you can customize various aspects of the theme to suit your preferences. Check out our [Customization Guide](customization) for more information.
 
 ## Troubleshooting
 
-Encountering issues? Our [Troubleshooting Guide](link-to-troubleshooting-guide) covers common problems and their solutions. If you can't find a solution, please report the issue on our [GitHub Issues](https://github.com/ungiglio/DiscordDiscordia/issues) page.
+Encountering issues? Our [Troubleshooting Guide](troubleshooting) covers common problems and their solutions. If you can't find a solution, please report the issue on our [GitHub Issues](https://github.com/ungiglio/DiscordDiscordia/issues) page.
 
 ## Support
 
