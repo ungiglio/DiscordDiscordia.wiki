@@ -48,7 +48,7 @@ Encountering issues? Our [Troubleshooting Guide](troubleshooting) covers common 
 Need help or have questions? Here are some ways to get support:
 
 - [FAQ](faq)
-- [Discord Server](https://discord.gg/kaphShJrcb)
+- [Discord Server](https://discord.gg/DDaRdZwB4h)
 - [GitHub Issues](https://github.com/ungiglio/DiscordDiscordia/issues)
 
 ---
