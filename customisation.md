@@ -5,11 +5,11 @@ This document it's an explanation of the customisation process for the "Lande de
 
 ### Introduction
 
-"Lande della Discordia" is a customizable Discord theme created by @ungiglio. This theme adds purple and light blue details to enhance your Discord client experience. Let's explore how to customize this theme to suit your preferences.
+"Lande della Discordia" is a customisable Discord theme created by @ungiglio. This theme adds purple and light blue details to enhance your Discord client experience. Let's explore how to customise this theme to suit your preferences.
 
 ### Customization Process
 
-To customize the "Lande della Discordia" theme, you'll need to modify the CSS variables defined in the `:root` selector. Here's a breakdown of each customization option:
+To customise the "Lande della Discordia" theme, you'll need to modify the CSS variables defined in the `:root` selector. Here's a breakdown of each customisation option:
 
 #### Color Variables
 
@@ -45,7 +45,7 @@ Adjust this value to change how quickly animations occur in the theme.
 --custom-title-margin-left: 10px;             /* Left margin for custom title */
 ```
 
-These options allow you to customize the appearance of the title bar at the top of the Discord window.
+These options allow you to customise the appearance of the title bar at the top of the Discord window.
 
 #### Channel Header Colors
 
@@ -59,7 +59,7 @@ These options allow you to customize the appearance of the title bar at the top 
 
 These variables control the colors of channel headers, icons, and selected channels.
 
-### How to Customize
+### How to Customise
 
 1. Open the file in a text editor.
 2. Find the `:root` selector and look for the variables mentioned above.
@@ -72,4 +72,4 @@ These variables control the colors of channel headers, icons, and selected chann
 - Remember that some colors may affect readability, so choose wisely.
 - Experiment with different combinations of colors to create a unique look.
 
-By customizing these variables, you can tailor the "Lande della Discordia" theme to perfectly match your personal style and preferences. Happy customizing!
+By customising these variables, you can tailor the "Lande della Discordia" theme to perfectly match your personal style and preferences. Happy customizing!
