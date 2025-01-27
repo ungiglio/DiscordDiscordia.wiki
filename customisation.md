@@ -7,7 +7,7 @@ This document it's an explanation of the customisation process for the "Lande de
 
 "Lande della Discordia" is a customisable Discord theme created by @ungiglio. This theme adds purple and light blue details to enhance your Discord client experience. Let's explore how to customise this theme to suit your preferences.
 
-### Customization Process
+### Customisation Process
 
 To customise the "Lande della Discordia" theme, you'll need to modify the CSS variables defined in the `:root` selector. Here's a breakdown of each customisation option:
 
