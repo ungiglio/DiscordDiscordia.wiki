@@ -5,4 +5,4 @@
 > Yes, you need to download the files from GitHub to install our theme
 
 > [!CAUTION]
-> *only download our theme from [github.com/ungiglio/DiscordDiscordia/](https://github.com/ungiglio/DiscordDiscordia/) or [betterdiscord.app/theme/Lande della Discordia](https://betterdiscord.app/theme/Lande%20della%20Discordia) to avoid malicious files*
+> *only download our theme from [github.com/ungiglio/DiscordDiscordia](https://github.com/ungiglio/DiscordDiscordia/) or [betterdiscord.app/theme/Lande della Discordia](https://betterdiscord.app/theme/Lande%20della%20Discordia) to avoid malicious files*
