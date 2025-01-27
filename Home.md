@@ -35,9 +35,9 @@ Lande della Discordia is designed for use with Vencord. To install:
 
 For detailed installation instructions, please visit our [Installation Guide](installation).
 
-## Customization
+## Customisation
 
-While Lande della Discordia looks great out of the box, you can customize various aspects of the theme to suit your preferences. Check out our [Customization Guide](customization) for more information.
+While Lande della Discordia looks great out of the box, you can customise various aspects of the theme to suit your preferences. Check out our [Customisation Guide](customisation) for more information.
 
 ## Troubleshooting
 
