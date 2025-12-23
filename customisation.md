@@ -54,6 +54,7 @@ Paste this snippet after last curly bracket `{}`:
     --icon-hover: rgb() !important;
     --highlighted-channel-color: rgb() !important;
     --custom-spoiler-color: rgb() !important;
+    --header-cat-rgb: 0, 0, 0 !important;
 }
 ```
 Now, here's the variables default values:
@@ -66,6 +67,7 @@ Now, here's the variables default values:
 --icon-hover: var(--text-channel-hover);
 --highlighted-channel-color: rgb(123, 176, 245);
 --custom-spoiler-color: rgb(148, 83, 212);
+--header-cat-rgb: 147, 106, 201;
 ```
 For simplicity here's a breakdown of every variable:
 
@@ -94,6 +96,11 @@ Selected/Unread channel color and notify dot color.
 
 #### # `--custom-spoiler-color`
 Spoiler cover color.
+
+#### # `--header-cat-rgb`
+Categories and Roles divider header color.
+>[!WARNING]
+>Its `--header-cat-rgb: 147, 106, 201;` in plain rgb, Do not add `rgb()` (like: `--header-cat-rgb: rgb(147, 106, 201);`) or it wont work!
 
 ## How to Customise
 
