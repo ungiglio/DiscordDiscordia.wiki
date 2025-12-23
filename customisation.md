@@ -1,72 +1,108 @@
-> [!WARNING]
-> This page it’s outdated and may contain obsolete code
+> [!NOTE]
+> Last updated at `23 dec 2025` for `v25.1`
 
 This document it's an explanation of the customisation process for the "Lande della Discordia" Discord theme.
 
-### Introduction
+## Introduction
 
 "Lande della Discordia" is a customisable Discord theme created by @ungiglio. This theme adds purple and light blue details to enhance your Discord client experience. Let's explore how to customise this theme to suit your preferences.
 
-### Customisation Process
+## Customisation
 
 To customise the "Lande della Discordia" theme, you'll need to modify the CSS variables defined in the `:root` selector. Here's a breakdown of each customisation option:
 
-#### Color Variables
+### Main Variables
 
 ```css
---rgb-highlight: 178, 102, 255;         /* Main highlight color */
---rgb-text: 197, 200, 198;              /* Main text color */
---rgb-close-button: 212, 18, 39;        /* Close/deny button color */
---rgb-online-color: 31, 147, 80;        /* Online status color */
---rgb-afk-color: 220, 163, 46;          /* AFK status color */
---rgb-dnd-color: 224, 58, 62;           /* Do Not Disturb status color */
---rgb-streaming-color: 188, 19, 254;    /* Streaming status color */
+--custom-image-url     /* Background image url */
+--app-blur             /* Blur applied to background image */
+--rgb-highlight        /* Main accent color */
+--rgb-close-button     /* Main color for danger operations and notify system */
+
+--rgb-online-color     /* Online color */
+--rgb-afk-color        /* Idle color */
+--rgb-dnd-color        /* Do not Disturb color */
+--rgb-streaming-color  /* Streaming color */
+
+--custom-title-text          /* Custom text you want to display */
+--custom-title-font-size     /* Size in pixels of the custom title text */
+--custom-title-font-family   /* Font family of the custom title */
+
+--custom-logo          /* App custom logo */
+--custom-logo-hover    /* App custom logo (on hover) */
+
+--show-dev-panel-info-static /* Set to 1 to show the static version, 0 to hide | (NOTE: for static to work also hover need to be 1) */
+--show-dev-panel-info-hover  /* Set to 1 to show the static or hover version, put 0 to hide */
 ```
 
-These variables allow you to adjust various colors throughout the Discord interface. You can change the RGB values to your preferred colors.
+### More Options
+Some customisation options are <ins>NOT</ins> available in default file and needs to be added manually.
 
-#### Animation Speed
+Paste this snippet after last curly bracket `{}`:
 
+>[!IMPORTANT]
+>Do not forget `:root,.theme-dark,.theme-light` or `!important` otherwise it wont work
 ```css
---transition-time: .3s;                 /* Animation speed */
+:root,
+.theme-dark,
+.theme-light {
+    --darkPurple-background: rgb() !important;
+    --memberlist-text: rgb() !important;
+    --new-msg-divider: rgb() !important;
+    --text-channel-normal: rgb() !important;
+    --text-channel-hover: rgb() !important;
+    --icon-hover: rgb() !important;
+    --highlighted-channel-color: rgb() !important;
+    --custom-spoiler-color: rgb() !important;
+}
 ```
-
-Adjust this value to change how quickly animations occur in the theme.
-
-#### Title Display Options
-
+Now, here's the variables default values:
 ```css
---show-original-title: 0;                     /* Show Discord's original title (0=no, 1=yes) */
---show-custom-title: 1;                       /* Show custom title (0=no, 1=yes) */
---custom-title-text: "Lande della Discordia"; /* Custom title text */
---custom-title-font-size: 18px;               /* Custom title font size */
---custom-title-font-weight: normal;           /* Custom title font weight */
---custom-title-margin-top: 0px;               /* Top margin for custom title */
---custom-title-margin-left: 10px;             /* Left margin for custom title */
+--darkPurple-background: rgb(46, 0, 58);
+--memberlist-text: var(--text-muted);
+--new-msg-divider: var(--cat-custom-color);
+--text-channel-normal: var(--text-lilac); 
+--text-channel-hover: var(--text-normal);
+--icon-hover: var(--text-channel-hover);
+--highlighted-channel-color: rgb(123, 176, 245);
+--custom-spoiler-color: rgb(148, 83, 212);
 ```
+For simplicity here's a breakdown of every variable:
 
-These options allow you to customise the appearance of the title bar at the top of the Discord window.
+#### # `--darkPurple-background`
+DarkPurple-background controls the text-area and user cards background color.
 
-#### Channel Header Colors
+#### # `--memberlist-text`
+Memberlist-text controls member list default names color and custom status text color.
 
-```css
---custom-channel-header-color: rgb(241, 236, 247);
---custom-channel-icon: rgb(153, 118, 187);
---custom-selected-channel-color: rgb(78, 209, 203);
---cat-custom-color: rgb(120, 138, 167);
---cat-custom-color-rgba: 120, 138, 167;
-```
+#### # `--new-msg-divider`
+New messages divider colors.
 
-These variables control the colors of channel headers, icons, and selected channels.
+<img width="225" height="40" alt="image" src="https://github.com/user-attachments/assets/d2a099ab-7a26-4f21-a4e1-7f3eeb772b00" />
 
-### How to Customise
+#### # `--text-channel-normal`
+Channels default color.
+
+#### # `--text-channel-hover`
+Channels default color on hover.
+
+#### # `--icon-hover`
+Channels icon color on hover.
+
+#### # `--highlighted-channel-color`
+Selected/Unread channel color and notify dot color.
+
+#### # `--custom-spoiler-color`
+Spoiler cover color.
+
+## How to Customise
 
 1. Open the file in a text editor.
 2. Find the `:root` selector and look for the variables mentioned above.
 3. Modify the values to your liking.
 4. Save the changes and check Discord for them to take effect.
 
-### Tips
+## Tips
 
 - Start with small adjustments and test frequently to ensure you're happy with the changes.
 - Remember that some colors may affect readability, so choose wisely.
