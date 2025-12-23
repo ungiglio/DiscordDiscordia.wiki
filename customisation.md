@@ -28,8 +28,8 @@ To customise the "Lande della Discordia" theme, you'll need to modify the CSS va
 --custom-title-font-size     /* Size in pixels of the custom title text */
 --custom-title-font-family   /* Font family of the custom title */
 
---custom-logo          /* App custom logo */
---custom-logo-hover    /* App custom logo (on hover) */
+--custom-logo                /* App custom logo */
+--custom-logo-hover          /* App custom logo (on hover) */
 
 --show-dev-panel-info-static /* Set to 1 to show the static version, 0 to hide | (NOTE: for static to work also hover need to be 1) */
 --show-dev-panel-info-hover  /* Set to 1 to show the static or hover version, put 0 to hide */
