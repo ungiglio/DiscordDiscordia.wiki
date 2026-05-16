@@ -1,5 +1,5 @@
 > [!NOTE]
-> Last updated at `23 dec 2025` for `v25.1`
+> Last updated at `16 may 2026` for `v25.1`
 
 This document it's an explanation of the customisation process for the "Lande della Discordia" Discord theme.
 
@@ -55,6 +55,8 @@ Paste this snippet after last curly bracket `{}`:
     --highlighted-channel-color: rgb() !important;
     --custom-spoiler-color: rgb() !important;
     --header-cat-rgb: 0, 0, 0 !important;
+    --background-message-hover: rgba() !important;
+    --text-msg-hover: rgb() !important;
 }
 ```
 Now, here's the variables default values:
@@ -68,6 +70,8 @@ Now, here's the variables default values:
 --highlighted-channel-color: rgb(123, 176, 245);
 --custom-spoiler-color: rgb(148, 83, 212);
 --header-cat-rgb: 147, 106, 201;
+--background-message-hover: rgba(20, 20, 20, 0.4);
+--text-msg-hover: var(--text-normal);
 ```
 For simplicity here's a breakdown of every variable:
 
@@ -101,6 +105,12 @@ Spoiler cover color.
 Categories and Roles divider header color.
 >[!WARNING]
 >Its `--header-cat-rgb: 147, 106, 201;` in plain rgb, Do not add `rgb()` (like: `--header-cat-rgb: rgb(147, 106, 201);`) or it wont work!
+
+#### # `--background-message-hover`
+Messages hover bacground color. Supports: `linear-gradient(Xdeg, rgb(), rgb())` and others gradients.
+
+#### # `--text-msg-hover`
+Messages hover text color.
 
 ## How to Customise
 
