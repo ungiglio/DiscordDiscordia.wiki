@@ -1,5 +1,5 @@
 > [!NOTE]
-> Last updated at `16 may 2026` for `v25.1`
+> Last updated at `17 november 2026` for `v25.1`
 
 This document it's an explanation of the customisation process for the "Lande della Discordia" Discord theme.
 
@@ -57,6 +57,7 @@ Paste this snippet after last curly bracket `{}`:
     --header-cat-rgb: 0, 0, 0 !important;
     --background-message-hover: rgba() !important;
     --text-msg-hover: rgb() !important;
+    --background-primary-solid: rgb() !important;
 }
 ```
 Now, here's the variables default values:
@@ -72,6 +73,7 @@ Now, here's the variables default values:
 --header-cat-rgb: 147, 106, 201;
 --background-message-hover: rgba(20, 20, 20, 0.4);
 --text-msg-hover: var(--text-normal);
+--background-primary-solid: rgb(28, 26, 30);
 ```
 For simplicity here's a breakdown of every variable:
 
@@ -111,6 +113,9 @@ Messages hover bacground color. Supports: `linear-gradient(Xdeg, rgb(), rgb())` 
 
 #### # `--text-msg-hover`
 Messages hover text color.
+
+#### # `--background-primary-solid`
+Solid version of `--background-primary` used in server settings header.
 
 ## How to Customise
 
